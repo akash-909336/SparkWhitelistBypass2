@@ -1,0 +1,5 @@
+name: SparkWhitelistBypass
+version: 1.0
+main: com.example.sparkbypass.Main
+api-version: "1.21"
+depend: [SparkLogin]
